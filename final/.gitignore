@@ -1,0 +1,13 @@
+# Raw & generated large datasets (reproducible from Cells 2-4)
+data/*.csv
+data/*.parquet
+
+# Excluded local config / environment files
+requirements.txt
+.venv/
+
+# Jupyter / Python / macOS artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
