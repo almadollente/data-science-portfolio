@@ -11,3 +11,11 @@ requirements.txt
 __pycache__/
 *.pyc
 .DS_Store
+
+# Ignore local data, generated model artifacts, and checkpoints
+final/data/
+final/artifacts/
+data/
+artifacts/
+.ipynb_checkpoints/
+.env
